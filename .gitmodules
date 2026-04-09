@@ -1,0 +1,12 @@
+[submodule "libs/stm32l0xx-hal-driver"]
+	path = libs/stm32l0xx-hal-driver
+	url = git@github.com:STMicroelectronics/stm32l0xx-hal-driver.git
+	branch = v1.10.7
+[submodule "libs/cmsis-device-l0"]
+	path = libs/cmsis-device-l0
+	url = git@github.com:STMicroelectronics/cmsis-device-l0.git
+	branch = v1.9.4
+[submodule "libs/cmsis-core"]
+	path = libs/cmsis-core
+	url = git@github.com:STMicroelectronics/cmsis-core.git
+	branch = 6.3.0
